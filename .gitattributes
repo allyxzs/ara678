@@ -1,0 +1,12 @@
+*.py linguist-language=Python linguist-detectable=true
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.js linguist-detectable=false
+tools/*.py linguist-vendored
+assets/*.svg linguist-vendored
+*.gif binary
+*.png binary
+*.md text
+*.json text
+bin/ara678 text eol=lf
+Makefile text eol=lf
