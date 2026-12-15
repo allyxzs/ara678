@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara678
+          python -m unittest discover -s tests -v
+      - name: Demo, painel no exemplo e gráfico byte a byte
+        run: |
+          ./bin/ara678 demo > /dev/null
+          ./bin/ara678 painel exemplo/execucoes.json > /dev/null
+          ./bin/ara678 grafico /tmp/grafico-678.svg
+          diff assets/grafico.svg /tmp/grafico-678.svg
