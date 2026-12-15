@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390">
+<rect width="880" height="390" fill="#101418"/>
+<text x="24" y="38" font-family="monospace" font-size="20" fill="#e8e6df">ARA 678 · Supervisor de Automações</text>
+<text x="24" y="62" font-family="monospace" font-size="13" fill="#9aa3ad">taxa de sucesso por fluxo · referência 2026-12-15T12:00:00-03:00 · pior score primeiro</text>
+<text x="24" y="112" font-family="monospace" font-size="13" fill="#e8e6df">sincroniza-estoque</text>
+<rect x="230" y="96" width="500" height="20" fill="#232a31"/>
+<rect x="230" y="96" width="187.5" height="20" fill="#d94f3d"/>
+<text x="742" y="112" font-family="monospace" font-size="13" fill="#e8e6df">37.5% · degradado · score 45.0</text>
+<text x="24" y="156" font-family="monospace" font-size="13" fill="#e8e6df">relatorio-semanal</text>
+<rect x="230" y="140" width="500" height="20" fill="#232a31"/>
+<rect x="230" y="140" width="333.5" height="20" fill="#7a7f87"/>
+<text x="742" y="156" font-family="monospace" font-size="13" fill="#e8e6df">66.7% · parado · score 38.3</text>
+<text x="24" y="200" font-family="monospace" font-size="13" fill="#e8e6df">importacao-planilha</text>
+<rect x="230" y="184" width="500" height="20" fill="#232a31"/>
+<rect x="230" y="184" width="500.0" height="20" fill="#d9a521"/>
+<text x="742" y="200" font-family="monospace" font-size="13" fill="#e8e6df">100.0% · atenção · score 15.0</text>
+<text x="24" y="244" font-family="monospace" font-size="13" fill="#e8e6df">notificacoes-email</text>
+<rect x="230" y="228" width="500" height="20" fill="#232a31"/>
+<rect x="230" y="228" width="375.0" height="20" fill="#d94f3d"/>
+<text x="742" y="244" font-family="monospace" font-size="13" fill="#e8e6df">75.0% · degradado · score 10.0</text>
+<text x="24" y="288" font-family="monospace" font-size="13" fill="#e8e6df">backup-diario</text>
+<rect x="230" y="272" width="500" height="20" fill="#232a31"/>
+<rect x="230" y="272" width="500.0" height="20" fill="#3fae5a"/>
+<text x="742" y="288" font-family="monospace" font-size="13" fill="#e8e6df">100.0% · saudável · score 0.0</text>
+<text x="24" y="332" font-family="monospace" font-size="13" fill="#e8e6df">limpeza-temporarios</text>
+<rect x="230" y="316" width="500" height="20" fill="#232a31"/>
+<rect x="230" y="316" width="500.0" height="20" fill="#3fae5a"/>
+<text x="742" y="332" font-family="monospace" font-size="13" fill="#e8e6df">100.0% · saudável · score 0.0</text>
+<text x="24" y="378" font-family="monospace" font-size="12" fill="#9aa3ad">dados fictícios da demo · gerado localmente, sem rede</text>
+</svg>
